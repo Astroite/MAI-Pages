@@ -32,7 +32,7 @@
     {
       "name": "MAI_0.6.5_x64-setup.exe",
       "size": 52186290,
-      "downloadCount": 5,
+      "downloadCount": 6,
       "githubUrl": "https://github.com/Astroite/MAI/releases/download/v0.6.5/MAI_0.6.5_x64-setup.exe",
       "mirrorUrl": "https://agent-mai-1255740528.cos.accelerate.myqcloud.com/releases/v0.6.5/MAI_0.6.5_x64-setup.exe",
       "platform": "windows"
@@ -54,5 +54,5 @@
       "platform": "unknown"
     }
   ],
-  "syncedAt": "2026-12-04T20:08:53.441Z"
+  "syncedAt": "2026-12-05T05:27:57.507Z"
 }
