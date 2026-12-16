@@ -24,7 +24,7 @@
     {
       "name": "mai-v0.6.5.zip",
       "size": 13596957,
-      "downloadCount": 1,
+      "downloadCount": 2,
       "githubUrl": "https://github.com/Astroite/MAI/releases/download/v0.6.5/mai-v0.6.5.zip",
       "mirrorUrl": "",
       "platform": "source"
@@ -54,5 +54,5 @@
       "platform": "unknown"
     }
   ],
-  "syncedAt": "2026-12-15T09:13:35.271Z"
+  "syncedAt": "2026-12-16T05:26:19.585Z"
 }
